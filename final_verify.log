@@ -1,0 +1,51 @@
+Mie Scattering Final Verification
+Date: 2026-04-06
+
+Project root:
+C:\Users\arthi\OneDrive\Desktop\Codes\Aravind_Code\mie scattering
+
+Command run:
+python mie_scattering_analysis.py
+
+Prepared detector datasets:
+  Without Mie Model
+    File: irradiance data for without mie model.txt
+    Peak irradiance: 2.5130E+02
+    Wing energy outside 2 mm: 0.1163%
+    EE50 radius: 0.2164 mm
+    EE70 radius: 0.2164 mm
+    EE75 radius: 0.3489 mm
+    EE80 radius: 0.3990 mm
+    EE90 radius: 0.5886 mm
+    EE95 radius: 0.6491 mm
+    EE99 radius: 0.7802 mm
+
+  With Mie Model
+    File: Irradiance data for wit mie model.txt
+    Peak irradiance: 1.6730E+02
+    Wing energy outside 2 mm: 0.1187%
+    EE50 radius: 0.2164 mm
+    EE70 radius: 0.3990 mm
+    EE75 radius: 0.4838 mm
+    EE80 radius: 0.5211 mm
+    EE90 radius: 0.6491 mm
+    EE95 radius: 0.7802 mm
+    EE99 radius: 1.0484 mm
+
+Generated output files:
+  output\spatial_profile_comparison.png
+  output\encircled_energy_comparison.png
+
+Verification notes:
+  encircled_energy_comparison.png hash:
+    006B4064D2432D42302BF0E4F9874B85292B17800ED5FC5ADCC19986FADDC1EF
+  spatial_profile_comparison.png dimensions:
+    3812 x 2371
+  encircled_energy_comparison.png dimensions:
+    2400 x 1050
+
+Result:
+  The EE50, EE80, EE90, EE95, and EE99 values were computed from the
+  two local Mie irradiance raw data files in this folder only.
+  Lens A was used only as the final_verify.log formatting reference.
+  No Lens A raw detector data was used for this Mie scattering output.
